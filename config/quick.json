@@ -1,0 +1,10 @@
+{
+  "_comment": "Small settings for tests and a fast check. Overrides default.json.",
+  "results_dir": "results_quick",
+  "well_tie": {"n_surrogates": 50, "phase_step_deg": 30},
+  "inversion": {"n_scenarios_lines": 8, "n_scenarios_loo": 20},
+  "pseudowells": {"n": 150, "scenario_pool": 8},
+  "knn": {"k": 30, "n_versions": 8},
+  "loo": {"n_surrogates": 50},
+  "members": {"n_noise": 5}
+}

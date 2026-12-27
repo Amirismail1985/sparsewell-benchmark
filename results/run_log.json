@@ -1,0 +1,57 @@
+{
+  "config": "config/default.json",
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "cpu_count": 4,
+  "steps": [
+    {
+      "script": "00_make_synthetic_data.py",
+      "seconds": 56.2
+    },
+    {
+      "script": "01_table1_fig1_scenarios_basemap.py",
+      "seconds": 0.6
+    },
+    {
+      "script": "02_table2_fig3_well_ties.py",
+      "seconds": 5.2
+    },
+    {
+      "script": "03_fig4_logs.py",
+      "seconds": 1.7
+    },
+    {
+      "script": "04_table3_fig5_lines.py",
+      "seconds": 25.6
+    },
+    {
+      "script": "05_run_loo.py",
+      "seconds": 191.6
+    },
+    {
+      "script": "06_table4_fig6_impedance_loo.py",
+      "seconds": 0.6
+    },
+    {
+      "script": "07_table5_fig7_fig8_facies_loo.py",
+      "seconds": 1.0
+    },
+    {
+      "script": "08_fig9_members.py",
+      "seconds": 0.8
+    },
+    {
+      "script": "09_stats_sign_tests.py",
+      "seconds": 0.8
+    }
+  ],
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "sklearn": "1.10.0",
+    "matplotlib": "3.11.2",
+    "pandas": "3.0.5"
+  },
+  "total_seconds": 284.2
+}

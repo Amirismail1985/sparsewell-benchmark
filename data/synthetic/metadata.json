@@ -1,0 +1,37 @@
+{
+  "seed": 20261227,
+  "n_lines": 10,
+  "n_traces": 100,
+  "trace_spacing_m": 50.0,
+  "dt_seismic_ms": 4.0,
+  "dt_log_ms": 1.0,
+  "window_ms": [
+    1100.0,
+    2700.0
+  ],
+  "wavelet": "Ormsby 4-8-25-32 Hz",
+  "wavelet_phase_deg": 130.0,
+  "signal_rms": 30000.0,
+  "noise_std": 4000.0,
+  "tie_shifts_ms": [
+    0,
+    8,
+    4,
+    12,
+    -8
+  ],
+  "td_drift": [
+    0.0,
+    0.0,
+    0.025,
+    0.0,
+    0.0
+  ],
+  "wells": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5"
+  ]
+}
