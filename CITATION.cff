@@ -10,18 +10,4 @@ authors:
 repository-code: "https://github.com/OWNER/sparsewell-benchmark"
 preferred-citation:
   type: article
-  title: "Uncertainty-aware impedance inversion and pseudo-well machine learning for facies prediction using 2D seismic and wells, Shushan Basin, Western Desert, Egypt"
-  authors:
-    - family-names: Ismail
-      given-names: Amir
-    - family-names: Shehata
-      given-names: Amer A.
-    - family-names: Ahmad
-      given-names: Ahmad B.
-    - family-names: Saadon
-      given-names: Abdullah B.
-    - family-names: Fnais
-      given-names: Mohammed S.
-    - family-names: Abdelrahman
-      given-names: Kamal
-  status: submitted
+Ismail et al., 2027
